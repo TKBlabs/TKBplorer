@@ -3,6 +3,24 @@
     <channel>
         <title>TKBplorer</title>
         <item>
+            <title>1.1.7</title>
+            <pubDate>Mon, 30 Nov 2026 11:20:47 +0900</pubDate>
+            <link>https://apps.tkbtk.com/TKBplorer/</link>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
+</head><body>
+<h3>追加</h3>
+<ul><li>サムネイル表示で、Shiftキーを押しながらクリックすると、その間のファイルをまとめて選択できるようにしました（リスト表示と同じ動き）。Commandキーを押しながらクリックで足したファイルは選択に残ります。</li></ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.7/TKBplorer_1.1.7.dmg" length="5057183" type="application/octet-stream" sparkle:edSignature="x+JGg8XPTiFZwuZl5Z2/Br+EPUE/Vs9NlKjv1oTC7oW4Gelq+Lm/sGJG8M0qtgiJOP3TMhcAgYCDk8Vi4AvKDQ=="/>
+        </item>
+        <item>
             <title>1.1.6</title>
             <pubDate>Thu, 26 Nov 2026 16:31:48 +0900</pubDate>
             <link>https://apps.tkbtk.com/TKBplorer/</link>
@@ -77,24 +95,6 @@
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.3/TKBplorer_1.1.3.dmg" length="4993810" type="application/octet-stream" sparkle:edSignature="JSAZstAWeN80/XZXdQ3aRRlszqSqFagq9AYA0QphJQPHdrJbd9CFD6jUrpmnnz0ZGKhR5riZra9yOB03I+sCCg=="/>
-        </item>
-        <item>
-            <title>1.1.2</title>
-            <pubDate>Fri, 20 Nov 2026 16:01:09 +0900</pubDate>
-            <link>https://apps.tkbtk.com/TKBplorer/</link>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
-</head><body>
-<h3>変更</h3>
-<ul><li>右クリックメニューやメニューバーの「このアプリケーションで開く」で、アプリ名の前にアプリのアイコンを表示するようにしました。</li></ul>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.2/TKBplorer_1.1.2.dmg" length="4956558" type="application/octet-stream" sparkle:edSignature="Cg4dDhSk4IRppYa75J19AE7L4j23PTOf6DmOIeHt62GlPNcwh8GhaTNYkNRyfY8EfTfh5KHb3ROzTnOg8OqiBg=="/>
         </item>
     </channel>
 </rss>
