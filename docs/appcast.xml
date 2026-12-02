@@ -3,6 +3,24 @@
     <channel>
         <title>TKBplorer</title>
         <item>
+            <title>1.1.8</title>
+            <pubDate>Wed, 02 Dec 2026 16:19:45 +0900</pubDate>
+            <link>https://apps.tkbtk.com/TKBplorer/</link>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
+</head><body>
+<h3>変更</h3>
+<ul><li>ワークスペースを切り替えて戻ったとき、選んでいたファイルとスクロール位置をそのまま戻すようにしました（リスト表示・サムネイル表示）。選んでいたファイルがその間に無くなっていた場合は、一つ上のファイルの位置を保ち、矢印キーでそこから選択を始められます。</li></ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.8/TKBplorer_1.1.8.dmg" length="5072925" type="application/octet-stream" sparkle:edSignature="0hsK2T37XNRdj7o5quAQQL9xsUI5AXAjICcDec8/4qLoin4aYBQczgWZSiA5wdmfJKn5wLiNrOqqU/vxB0wlBQ=="/>
+        </item>
+        <item>
             <title>1.1.7</title>
             <pubDate>Mon, 30 Nov 2026 11:20:47 +0900</pubDate>
             <link>https://apps.tkbtk.com/TKBplorer/</link>
@@ -77,24 +95,6 @@
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.4/TKBplorer_1.1.4.dmg" length="5031941" type="application/octet-stream" sparkle:edSignature="fI6B2H2hs50WYBKPGOsz83DIeyxWuM8L/gsRQQ324myLBvEefyBH/KPV1mmo726nFYZKHZ02mnp/gaFKgvoBBw=="/>
-        </item>
-        <item>
-            <title>1.1.3</title>
-            <pubDate>Sun, 22 Nov 2026 12:11:20 +0900</pubDate>
-            <link>https://apps.tkbtk.com/TKBplorer/</link>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
-</head><body>
-<h3>追加</h3>
-<ul><li>HEIC/HEIFファイルの右クリックメニューに「変換」を追加し、元のサイズのままPNGまたはJPEGに変換できるようにしました。</li><li>MOVファイルの右クリックメニューの「変換」から、MP4（1080pまたは720p）に変換できるようにしました。高画質で撮った動画を、共有しやすい容量に小さくできます。</li></ul>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.3/TKBplorer_1.1.3.dmg" length="4993810" type="application/octet-stream" sparkle:edSignature="JSAZstAWeN80/XZXdQ3aRRlszqSqFagq9AYA0QphJQPHdrJbd9CFD6jUrpmnnz0ZGKhR5riZra9yOB03I+sCCg=="/>
         </item>
     </channel>
 </rss>
