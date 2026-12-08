@@ -3,6 +3,26 @@
     <channel>
         <title>TKBplorer</title>
         <item>
+            <title>1.1.9</title>
+            <pubDate>Tue, 08 Dec 2026 18:18:58 +0900</pubDate>
+            <link>https://apps.tkbtk.com/TKBplorer/</link>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
+</head><body>
+<h3>追加</h3>
+<ul><li>HomeキーとEndキーで、先頭・最後のファイルを選べるようにしました（リスト・サムネイル・カラムのすべての表示形式）。</li><li>PageUp・PageDownの動作を、設定の「ショートカット」タブで選べるようにしました。既定はFinderと同じ「スクロールだけする」で、「1画面分先の項目を選ぶ」にするとWindowsのエクスプローラーと同じ動きになります。</li></ul>
+<h3>変更</h3>
+<ul><li>「戻る」「進む」でフォルダに戻ったとき、そのフォルダを離れたときに選んでいたファイルとスクロール位置を戻すようにしました。フォルダをダブルクリックで開いてから戻ったときは、そのフォルダが選ばれた状態になります。</li><li>親フォルダへ移動したとき、いま出てきたフォルダを選んだ状態にしました。</li><li>サムネイル表示で名前の変更が始まるのは、選択中のファイルの名前をクリックしたときだけにしました。サムネイルをクリックしても名前の変更は始まりません。</li><li>サムネイル表示でも、PageUp・PageDownで1画面分スクロールするようにしました（これまでは何も起きませんでした）。</li></ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.9/TKBplorer_1.1.9.dmg" length="5095761" type="application/octet-stream" sparkle:edSignature="aRSKZ9o5NRjDavQ5Md5hvOkZfd4ulbbNMTcKLsioW8whbGlLumBy9DjUEhitMDQkLVvfznIcrYC/tgbC4jPVBg=="/>
+        </item>
+        <item>
             <title>1.1.8</title>
             <pubDate>Wed, 02 Dec 2026 16:19:45 +0900</pubDate>
             <link>https://apps.tkbtk.com/TKBplorer/</link>
@@ -73,28 +93,6 @@
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.5/TKBplorer_1.1.5.dmg" length="5044280" type="application/octet-stream" sparkle:edSignature="EPDKEjOi95yc23DsRWA0yyDpFg+fXY63i6je2fI36uwrQLrgXLtPVt5mixDGoIHIr5L4+oCDDsBU/5R/GWCyDw=="/>
-        </item>
-        <item>
-            <title>1.1.4</title>
-            <pubDate>Tue, 24 Nov 2026 15:04:59 +0900</pubDate>
-            <link>https://apps.tkbtk.com/TKBplorer/</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
-</head><body>
-<h3>追加</h3>
-<ul><li>画像ファイル（JPEG・TIFF・HEIC/HEIF・PNG・BMP）の右クリックメニューに「回転」を追加し、左または右に90度回転できるようにしました。</li><li>「このアプリケーションで開く」に「その他…」を追加し、一覧にないアプリを選んで開けるようにしました。「常にこのアプリケーションで開く」をオンにすると、その種類のファイルの既定のアプリになります。</li></ul>
-<h3>変更</h3>
-<ul><li>「このアプリケーションで開く」で、最近使ったアプリを上に表示するようにしました。設定で名前順（Finderと同じ）に変更できます。</li></ul>
-<h3>修正</h3>
-<ul><li>読み込みマークが出たり消えたりするたびに、検索欄が左右に動いていた問題を修正しました。</li><li>macOS 27で、右クリックメニューのアプリのアイコンやラベルの色が表示されないことがある問題を修正しました。</li></ul>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.4/TKBplorer_1.1.4.dmg" length="5031941" type="application/octet-stream" sparkle:edSignature="fI6B2H2hs50WYBKPGOsz83DIeyxWuM8L/gsRQQ324myLBvEefyBH/KPV1mmo726nFYZKHZ02mnp/gaFKgvoBBw=="/>
         </item>
     </channel>
 </rss>
