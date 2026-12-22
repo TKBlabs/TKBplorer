@@ -3,6 +3,26 @@
     <channel>
         <title>TKBplorer</title>
         <item>
+            <title>1.1.10</title>
+            <pubDate>Wed, 23 Dec 2026 01:12:56 +0900</pubDate>
+            <link>https://apps.tkbtk.com/TKBplorer/</link>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>1.1.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
+</head><body>
+<h3>変更</h3>
+<ul><li>ZIPを展開したとき、中身がZIPと同じ名前のフォルダ1つだけなら、フォルダが二重にならないようにしました。</li><li>フォルダ1つをZIPにしたとき、中身だけでなくフォルダ自体も入るようにしました。</li><li>別のディスクへの移動や「置き換える」で、消す必要のある項目がロックされているときは、何も変更しないうちに知らせて止めるようにしました。</li></ul>
+<h3>修正</h3>
+<ul><li>シンボリックリンク経由で同じフォルダへ「移動して置き換え」すると、ファイルが消える問題を修正しました。</li><li>移動・置き換え・移動の取り消し・ゴミ箱のない場所での削除が途中で失敗したとき、一部のファイルが失われることがある問題を修正しました。</li><li>共有フォルダで、別のMacのTKBplorerがコピー中のファイルを片付けてしまうことがある問題を修正しました。共有フォルダを複数のMacで使っている場合は、すべてのMacのTKBplorerを更新してください。</li><li>同じ名前のフォルダが重なっているとき、内側のフォルダを上へ「移動して置き換え」すると、さらに内側のフォルダが消える問題を修正しました。</li><li>複数の画像が入ったHEICやアニメーションPNGを回転すると、1枚だけになる問題を修正しました。複数ページのTIFFも、すべてのページが回転します。</li><li>バッチ名前変更が途中で失敗すると、ファイルが見えなくなることがある問題を修正しました。大文字・小文字だけの変更もできるようにしました。</li><li>複数の項目をZIPにしたとき、「-」で始まる名前のファイルが入らないことがある問題と、シンボリックリンクのリンク先まで取り込む問題を修正しました。</li><li>ZIPの作成をキャンセルすると、作りかけのZIPが残る問題を修正しました。</li><li>リンク切れのシンボリックリンクを、コピー・移動・名前変更・ゴミ箱への移動ができない問題を修正しました。</li><li>ロックされたファイルをコピーできない問題を修正しました。コピー先もロックされた状態になります。</li></ul>
+</body></html>
+]]></description>
+            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.10/TKBplorer_1.1.10.dmg" length="5108502" type="application/octet-stream" sparkle:edSignature="OifMeAOnoAwZbZ+8enxWqBkTchUNZjvuC5xKe8yXhcOKe6I156TjjxnG6nwm70DkJsw2EzXUP+pOvLRLgAH6CQ=="/>
+        </item>
+        <item>
             <title>1.1.9</title>
             <pubDate>Tue, 08 Dec 2026 18:18:58 +0900</pubDate>
             <link>https://apps.tkbtk.com/TKBplorer/</link>
@@ -75,24 +95,6 @@
 </body></html>
 ]]></description>
             <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.6/TKBplorer_1.1.6.dmg" length="5051955" type="application/octet-stream" sparkle:edSignature="W8hf8oYJhwp5UxDtK0BnlKftZyP4SOkuf/uihev5DweY8QuyXp3VcQ2tpRCtlGJoLFPVg/LCImrcXoyiqKYiCg=="/>
-        </item>
-        <item>
-            <title>1.1.5</title>
-            <pubDate>Thu, 26 Nov 2026 12:00:29 +0900</pubDate>
-            <link>https://apps.tkbtk.com/TKBplorer/</link>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8">
-<style>body{font-family:-apple-system,sans-serif;font-size:13px;line-height:1.7;margin:0;padding:4px}h3{font-size:13px;margin:0.8em 0 0.2em}h3:first-child{margin-top:0}ul{padding-left:1.2em;margin:0.2em 0}</style>
-</head><body>
-<h3>追加</h3>
-<ul><li>画像ファイルの右クリックメニューに「回転情報を補正して画像をコピー」を追加しました。写真の向き情報を反映して、見たままの向きの画像をクリップボードに入れます。クイックルックの「画像をコピー」では、逆さまや横向きに撮った写真が向きを無視してコピーされることがあります（macOSの不具合）。</li></ul>
-</body></html>
-]]></description>
-            <enclosure url="https://github.com/TKBlabs/TKBplorer/releases/download/v1.1.5/TKBplorer_1.1.5.dmg" length="5044280" type="application/octet-stream" sparkle:edSignature="EPDKEjOi95yc23DsRWA0yyDpFg+fXY63i6je2fI36uwrQLrgXLtPVt5mixDGoIHIr5L4+oCDDsBU/5R/GWCyDw=="/>
         </item>
     </channel>
 </rss>
